@@ -14,7 +14,8 @@ baseline configuration and exceptions to the repository.
 - Tracks versions pinned in a Dockerfile `ARG` that follows a
   `# renovate: datasource=… depName=…` comment, through Renovate's
   `customManagers:dockerfileVersions` preset.
-- Runs lock file maintenance on Saturday, UTC.
+- Runs lock file maintenance on Saturday, UTC. It passes the release-age check
+  without a release timestamp, which an update to the lock file doesn't have.
 - Rebases pull requests only when they conflict, so a merge to the default
   branch doesn't rerun checks on every open pull request. Release tag bumps of
   `langri-sha/skills` merge themselves, so they still rebase whenever they fall
