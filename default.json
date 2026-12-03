@@ -4,7 +4,8 @@
   "extends": ["customManagers:dockerfileVersions"],
   "rebaseWhen": "conflicted",
   "lockFileMaintenance": {
-    "schedule": ["on saturday"]
+    "schedule": ["on saturday"],
+    "minimumReleaseAgeBehaviour": "timestamp-optional"
   },
   "packageRules": [
     {
