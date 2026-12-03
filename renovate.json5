@@ -8,6 +8,7 @@
   reviewersFromCodeOwners: true,
   lockFileMaintenance: {
     enabled: true,
+    schedule: ['on saturday'],
   },
   postUpdateOptions: ['pnpmDedupe'],
   packageRules: [
