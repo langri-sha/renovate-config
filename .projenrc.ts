@@ -49,6 +49,9 @@ const project = new Project({
   },
   prettier: {},
   renovate: {
+    lockFileMaintenance: {
+      schedule: ['on saturday'],
+    },
     packageRules: [
       {
         description: 'Update our own packages together',
