@@ -1,5 +1,11 @@
 # renovate-config
 
+## 0.3.0
+
+### Minor Changes
+
+- 0730e23: Let lock file maintenance pass the release-age check without a release timestamp, which it doesn't have. Its pull requests no longer stay pending on `renovate/stability-days`.
+
 ## 0.2.0
 
 ### Minor Changes
