@@ -51,6 +51,7 @@ const project = new Project({
   renovate: {
     lockFileMaintenance: {
       schedule: ['on saturday'],
+      minimumReleaseAgeBehaviour: 'timestamp-optional',
     },
     packageRules: [
       {
