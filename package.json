@@ -37,7 +37,7 @@
     "lint-staged": "17.6.2",
     "prettier": "3.9.9",
     "projen": "0.104.1",
-    "renovate": "45.4.0",
+    "renovate": "45.6.0",
     "skills": "1.9.0",
     "typescript": "6.0.3"
   },
