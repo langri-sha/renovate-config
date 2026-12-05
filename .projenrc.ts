@@ -50,7 +50,7 @@ const project = new Project({
   prettier: {},
   renovate: {
     lockFileMaintenance: {
-      schedule: ['on saturday'],
+      schedule: ['* 0-3 * * 6'],
       minimumReleaseAgeBehaviour: 'timestamp-optional',
     },
     packageRules: [

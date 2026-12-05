@@ -8,7 +8,7 @@
   reviewersFromCodeOwners: true,
   lockFileMaintenance: {
     enabled: true,
-    schedule: ['on saturday'],
+    schedule: ['* 0-3 * * 6'],
     minimumReleaseAgeBehaviour: 'timestamp-optional',
   },
   postUpdateOptions: ['pnpmDedupe'],
