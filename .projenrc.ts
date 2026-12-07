@@ -17,7 +17,7 @@ const project = new Project({
     repository: 'langri-sha/renovate-config',
 
     type: 'module',
-    devDeps: ['renovate@45.14.1'],
+    devDeps: ['renovate@45.15.1'],
   },
   changesets: {
     config: { privatePackages: { version: true, tag: true } },
