@@ -47,7 +47,7 @@
     },
     {
       "name": "renovate",
-      "version": "45.15.1",
+      "version": "45.15.3",
       "type": "build"
     },
     {
