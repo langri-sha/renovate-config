@@ -213,8 +213,8 @@ importers:
         specifier: 0.104.1
         version: 0.104.1(constructs@10.8.1)
       renovate:
-        specifier: 45.18.2
-        version: 45.18.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.19.0
+        version: 45.19.0(supports-color@7.2.0)(typanion@3.14.0)
       skills:
         specifier: 1.9.0
         version: 1.9.0
@@ -2548,8 +2548,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.18.2:
-    resolution: {integrity: sha512-epTDojywRe3HMnl2401Uwx4rvAZ2ZIYRaf5ISyvn0RUPiHhIKC2Yo3PDCZYBI009F0rw/Gn2Jl2QpaoUJ7LBCg==}
+  renovate@45.19.0:
+    resolution: {integrity: sha512-mfmJjBoABULuaFbzbRGaHKT+yGtScXQsQfh0HJ2p6uvcM6bxNeYQN/lu2R4rfofTnYJsBjz8CHYJ5y4M9G0UOw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -5687,7 +5687,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.18.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.19.0(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
