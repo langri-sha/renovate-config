@@ -87,6 +87,12 @@ const project = new Project({
         automergeType: 'pr',
         automergeStrategy: 'rebase',
       },
+      {
+        description:
+          'Hold the Dagger CLI and engine at beta.32 until both move to 1.0 together, then lift this rule: https://github.com/langri-sha/dagger/issues/373',
+        matchDepNames: ['dagger/dagger'],
+        allowedVersions: '<=1.0.0-beta.32',
+      },
     ],
   },
   typeScriptConfig: {},
