@@ -89,7 +89,7 @@ const project = new Project({
       },
       {
         description:
-          'Hold the Dagger CLI and engine at beta.32 until both move to 1.0 together, then lift this rule: https://github.com/langri-sha/dagger/issues/373',
+          'Keep the Dagger CLI and engine no newer than the engine our runners share, and raise this with each engine move',
         matchDepNames: ['dagger/dagger'],
         allowedVersions: '<=1.0.0-beta.32',
       },
