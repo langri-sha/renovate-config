@@ -110,7 +110,7 @@ const project = new Project({
 })
 
 project.package?.addEngine('pnpm', '>= 11.0.0')
-project.package?.addField('packageManager', 'pnpm@12.24.0')
+project.package?.addField('packageManager', 'pnpm@12.30.1')
 project.package?.addField('private', true)
 
 project.synth()
