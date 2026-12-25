@@ -8,6 +8,11 @@ baseline configuration and exceptions to the repository.
 
 - Groups updates to `@langri-sha/**` packages under **langri-sha projen
   toolchain**, so they arrive as one pull request.
+- For now, holds `@langri-sha/projen-project` updates from 0.57.1 or older for
+  approval on the Dependency Dashboard, each on a branch of its own, until every
+  repository that extends this preset and runs Renovate is past 0.57.1. Removing
+  the rule before then opens every held update at once and abandons approved
+  pull requests that aren't merged yet.
 - Skips Renovate's release-age wait for `@langri-sha/**` packages and for
   anything matching `langri-sha/**`, such as our GitHub Actions and Terraform
   modules.

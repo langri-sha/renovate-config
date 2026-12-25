@@ -15,6 +15,14 @@
       "matchPackageNames": ["@langri-sha/**"]
     },
     {
+      "description": "Temporary: release the preset to our repositories in batches, each approved on its Dependency Dashboard and on a branch of its own, so our other packages keep flowing. Remove once every repository Renovate runs on is past 0.57.1",
+      "matchPackageNames": ["@langri-sha/projen-project"],
+      "matchCurrentVersion": "<=0.57.1",
+      "groupName": "langri-sha preset rollout",
+      "groupSlug": "langri-sha-preset-rollout",
+      "dependencyDashboardApproval": true
+    },
+    {
       "description": "Install our own packages without waiting them out",
       "matchPackageNames": ["@langri-sha/**"],
       "minimumReleaseAge": null
