@@ -29,8 +29,9 @@ baseline configuration and exceptions to the repository.
   `behind-base-branch` with it, as Renovate's pull request automerge doesn't
   check that a branch is up to date.
 - Holds `typescript` below 7, until typescript-eslint and jsii support it.
-- Keeps the Dagger CLI and engine no newer than v1.0.0-beta.32, the engine our
-  runners share. Raise it with each engine move.
+- Keeps the Dagger CLI and engine no newer than v1.0.0, the engine our runners
+  share. A repository on a newer CLI than that engine fails its checks, so move
+  the engine first, then raise it.
 
 It does not enable automerge, and it does not extend `config:recommended`.
 
