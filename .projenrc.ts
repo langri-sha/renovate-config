@@ -89,9 +89,9 @@ const project = new Project({
       },
       {
         description:
-          'Keep the Dagger CLI and engine no newer than the engine our runners share, and raise this with each engine move',
+          'Keep the Dagger CLI and engine no newer than the engine our runners share. A repository on a newer CLI than that engine fails its checks, so move the engine first, then raise this',
         matchDepNames: ['dagger/dagger'],
-        allowedVersions: '<=1.0.0-beta.32',
+        allowedVersions: '<=1.0.0',
       },
     ],
   },
